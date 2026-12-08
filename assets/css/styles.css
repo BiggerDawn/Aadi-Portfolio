@@ -45,3 +45,50 @@
 .contact-aside p:last-child{margin-top:12px}
 @media(max-width:700px){.hero-portrait{justify-self:stretch;max-width:500px}.hero-portrait img{aspect-ratio:4/4.3}.pcr-photo-strip{gap:12px}.pcr-photo-strip img{height:110px}.hero-facts .fact-value{white-space:normal}.footer-heading{font-size:23px}}
 @media print{.pcr-photo-strip{display:none!important}}
+
+
+/* Sage and slate portfolio theme, December 2026. Screen-only so print stays clean. */
+@media screen {
+  :root {
+    --paper: #e1e9e1;
+    --white: #edf1e9;
+    --ink: #203a40;
+    --muted: #4b615f;
+    --line: #b6c7bc;
+    --sage: #ceddd2;
+    --sage-dark: #375c50;
+    --sand: #dedfd0;
+    --accent: #dbe6a9;
+  }
+  body {
+    background-color: #e1e9e1;
+    background-image: radial-gradient(ellipse at 88% 4%, #efe9d9 0, transparent 43%), radial-gradient(ellipse at 4% 45%, #c8dbd1 0, transparent 55%), linear-gradient(145deg,#dce7dd 0%,#e3eae1 52%,#d1e0da 100%);
+    background-attachment: fixed;
+  }
+  .site-header { background: #d7e3d9; border-bottom-color: #b5c9be; }
+  .brand-mark { background: #e9eee4; }
+  .section-line { border-color: #aebfb3; }
+  .hero-portrait { box-shadow: 0 15px 40px rgba(26,55,46,.13); }
+  .site-footer { background: #cadbd2; border-top-color: #aec3b7; }
+  .interest-section { background: #c9dbce; }
+  .resume-aside,.contact-aside,.final-reflection { background: #c8dacf; border: 1px solid #afc5b8; }
+  .pcr-heading { padding-bottom: 25px; }
+  .pcr-toolbar { border-top: 1px solid var(--line); padding-top: 24px; }
+  .search-field input { background: #eaf0e8; border-color: #a3baab; }
+  .pcr-category { padding: 28px 30px 9px; border: 1px solid #b6c9ba; border-radius: 13px; background: rgba(236,242,234,.55); box-shadow: 0 6px 22px rgba(34,60,49,.045); }
+  .pcr-category .category-heading { border-bottom-color: #adbfaf; }
+  .pcr-personal-photos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; margin-top: 20px; }
+  .pcr-personal-photos img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 7px; border: 1px solid #b2c5b7; background: #d3dfd5; }
+  .pcr-personal-photos img:first-child { object-position: 50% 24%; }
+  .pcr-personal-photos img:nth-child(2) { object-position: 48% 60%; }
+  .pcr-nav .nav-note { margin-top: 15px; }
+  .points-pill { background: #d4e2d3; color: #284b3a; }
+  .final-reflection { border-radius: 13px; }
+  @media(max-width: 1000px) { .pcr-personal-photos { width: min(100%, 190px); margin-top: 16px; } }
+  @media(max-width: 767px) {
+    body { background-attachment: scroll; }
+    .nav-links { background: #d7e3d9; }
+    .pcr-category { padding: 19px 17px 5px; border-radius: 10px; }
+    .pcr-personal-photos { width: min(100%, 160px); gap: 8px; }
+  }
+}
