@@ -8,9 +8,9 @@
   "theme_color": "#162e38",
   "icons": [
     {
-      "src": "assets/images/avatar.webp",
-      "sizes": "256x256",
-      "type": "image/webp"
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ]
 }
